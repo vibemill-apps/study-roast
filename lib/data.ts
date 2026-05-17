@@ -9,3 +9,4 @@ export const suggestedPrompts = [
   "I just wasted 3 hours on TikTok",
   "What should I study first?",
 ];
+// trying
