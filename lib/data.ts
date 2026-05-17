@@ -10,3 +10,4 @@ export const suggestedPrompts = [
   "What should I study first?",
 ];
 // trying
+// fix later
